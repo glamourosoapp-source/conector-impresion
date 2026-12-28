@@ -174,3 +174,7 @@ Las dos piden el mismo token que `/print`. El archivo (`pos-backup.json`, en la 
 **El conector no habla con el servidor de Glamouroso.** No tiene credenciales y no se las vamos a dar: esto es un espejo para restaurar, no un segundo camino de subida. Subir desde el conector con el navegador cerrado se evaluará después del piloto.
 
 La caja restaura sola: si al arrancar su base local está vacía y el conector tiene un respaldo con eventos, los vuelve a encolar y avisa en pantalla.
+
+## Trabajar con agentes de IA
+
+Las instrucciones para cualquier agente están en [AGENTS.md](AGENTS.md), y la memoria del proyecto en [docs/agents/](docs/agents/). No agregues `CLAUDE.md` ni reglas propias de una herramienta. Tras clonar, corre `bash scripts/agents-setup.sh`: crea los enlaces y valida la configuración.
